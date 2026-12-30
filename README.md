@@ -1,5 +1,7 @@
 # Ayush Ladumor — Portfolio
 
+**Live:** <https://ayushladumordev.github.io/ayush-portfolio/>
+
 Personal portfolio of **Ayush Ladumor**, a Full Stack Web and Flutter developer based in Bardoli, Gujarat, India.
 
 A single-page static site: no build step, no framework, no `node_modules`. Open `index.html` and it runs.
@@ -91,7 +93,9 @@ To switch providers, change only the `action` URL on the `#contactform` element 
 
 Any static host works — Vercel, Netlify, GitHub Pages, Cloudflare Pages. There is nothing to build; point the host at the repository root.
 
-> **Before going live:** update `og:url`, `og:image`, `twitter:image` and the `canonical` link in the `<head>` of `index.html` to the real domain. They currently hold a placeholder.
+Currently deployed on **GitHub Pages** from `main` / root — <https://ayushladumordev.github.io/ayush-portfolio/>.
+
+> Moving to a custom domain? Update `og:url`, `og:image`, `twitter:image` and the `canonical` link in the `<head>` of `index.html` to match, or the social preview will keep pointing at the old host.
 
 ## Credits
 

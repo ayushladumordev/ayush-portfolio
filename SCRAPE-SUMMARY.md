@@ -1,5 +1,7 @@
 # Ayush Ladumor — Portfolio
 
+**Live:** https://ayushladumordev.github.io/ayush-portfolio/
+
 **Live content:** personal portfolio for Ayush Ladumor, full-stack web developer (Bardoli, Gujarat)
 **Origin:** structure derived from Themesflat *Isak Personal Portfolio* HTML template
 **Contact:** ayushahir434@gmail.com · [github.com/ayushahir434](https://github.com/ayushahir434)
@@ -83,7 +85,6 @@ can replace it by changing only the `action` URL.
 
 - `assets/images/overlay-2.mp4` is **5.8 MB** and `avatar/ayush.png` is **1.5 MB** — both need
   compressing (no ffmpeg/ImageMagick on this machine, so it has to be done elsewhere).
-- Update the `og:url` / `canonical` / `og:image` host in `<head>` once the real domain is known.
 - Service section images (`service-1..6.jpg`) are still stock template photos.
 
 ## Preview locally
