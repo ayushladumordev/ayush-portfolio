@@ -8107,3 +8107,87 @@ body.work-detail-open .wg-work .wrap.active {
     padding-top: 24px;
   }
 }
+
+/* Published Apps (Experience section) */
+.apps-block {
+  margin-top: 56px;
+}
+.apps-block .sect-tag {
+  margin-bottom: 16px;
+}
+.apps-note {
+  margin-bottom: 24px;
+}
+.apps-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.wg-app .app-link {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 16px;
+  border-radius: 16px;
+  background-color: var(--white);
+  box-shadow: var(--shadow);
+  transition: all 0.3s ease;
+}
+.wg-app .app-link:hover {
+  transform: translateY(-2px);
+}
+.wg-app .app-icon {
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  overflow: hidden;
+  line-height: 0;
+}
+.wg-app .app-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.wg-app .app-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  flex: 1;
+}
+.wg-app .app_name {
+  letter-spacing: -0.01em;
+  line-height: 1.35;
+}
+.wg-app .app-arrow {
+  flex-shrink: 0;
+  color: var(--primary);
+  font-size: 16px;
+  line-height: 0;
+  opacity: 0;
+  transform: translate(-4px, 4px);
+  transition: all 0.3s ease;
+}
+.wg-app .app-link:hover .app-arrow {
+  opacity: 1;
+  transform: translate(0, 0);
+}
+.dark-mode .wg-app .app-link {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.08) 0%, rgba(255, 255, 255, 0.04) 100%);
+}
+@media (max-width: 767px) {
+  .apps-list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .apps-block {
+    margin-top: 40px;
+  }
+  .wg-app .app-arrow {
+    opacity: 1;
+    transform: none;
+  }
+}

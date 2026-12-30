@@ -23,7 +23,7 @@
 |----|---------|
 | `#home` | Hero — headline, counters, tech marquee |
 | `#about` | About + project/education highlights |
-| `#education` | Education & Experience timeline + Certifications |
+| `#education` | Education & Experience timeline + Published Apps + Certifications |
 | `#work` | Work Highlights (2 projects, sticky stack + fullscreen detail modal) |
 | `#service` | Services accordion (Web Development, Mobile App Development, Backend/APIs/Deployment) |
 | `#tech` | Tech stack by category |
@@ -37,12 +37,13 @@
 - **Location:** Bardoli, Gujarat, India
 - **Contact:** +91 99255 74559 · ayushahir434@gmail.com · linkedin.com/in/ayush-ladumor
 - **Tagline:** "I'm building web apps & interfaces that people actually use"
-- **Stats:** 2+ projects built · 10+ technologies
+- **Stats:** 9+ apps & projects shipped · 10+ technologies
 - **Current role:** Full Stack Developer at BrainFleck Solutions (Sep 2025 – present)
 - **Education:**
   - BCA — Uka Tarsadia University (Jun 2022 – May 2025), CGPA 7.05
   - High School Diploma — GSEB, Gujarat (2022)
 - **Certifications:** Google Analytics for Beginners · Introduction to Search Engine Optimization
+- **Published apps (Google Play, BrainFleck Solutions):** JapTap · AutoPubliX · OvaCycle · Habit Tracker · Debt Payoff Planner · ProPushup · ProSquat
 - **Projects:**
   - **BENEDICTUS** (2025) — spiritual platform, React.js / Tailwind CSS / jQuery
   - **Threads Online** (2024) — women's apparel e-commerce, PHP / MySQL / JavaScript
