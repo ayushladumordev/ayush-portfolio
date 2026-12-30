@@ -23,7 +23,7 @@
 |----|---------|
 | `#home` | Hero — headline, counters, tech marquee |
 | `#about` | About + project/education highlights |
-| `#education` | Education & Experience timeline + Published Apps + Certifications |
+| `#education` | Education & Experience timeline + Featured Product + Published Apps + Certifications |
 | `#work` | Work Highlights (2 projects, sticky stack + fullscreen detail modal) |
 | `#service` | Services accordion (Web Development, Mobile App Development, Backend/APIs/Deployment) |
 | `#tech` | Tech stack by category |
@@ -43,7 +43,8 @@
   - BCA — Uka Tarsadia University (Jun 2022 – May 2025), CGPA 7.05
   - High School Diploma — GSEB, Gujarat (2022)
 - **Certifications:** Google Analytics for Beginners · Introduction to Search Engine Optimization
-- **Published apps (Google Play, BrainFleck Solutions):** JapTap · AutoPubliX · OvaCycle · Habit Tracker · Debt Payoff Planner · ProPushup · ProSquat
+- **Featured product:** AutoPubliX — AI social media automation SaaS (autopublix.com + Android & iOS apps)
+- **Published apps (Google Play, BrainFleck Solutions):** JapTap · OvaCycle · Habit Tracker · Debt Payoff Planner · ProPushup · ProSquat
 - **Projects:**
   - **BENEDICTUS** (2025) — spiritual platform, React.js / Tailwind CSS / jQuery
   - **Threads Online** (2024) — women's apparel e-commerce, PHP / MySQL / JavaScript
