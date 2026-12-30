@@ -73,11 +73,11 @@ Static HTML + Bootstrap 5 + jQuery + GSAP + Lenis. No build step, no framework.
 
 ## Contact form
 
-Posts JSON-AJAX to **FormSubmit** (`https://formsubmit.co/ajax/ayushahir434@gmail.com`).
-The **first** submission triggers a one-time activation email — click the link in it once and
-the form goes live. To switch providers (Formspree, Web3Forms), change only the `action` URL
-in [`index.html`](index.html); the handler in [`main.js`](assets/js/main.js) already reads all
-three response shapes.
+Posts JSON-AJAX to **Web3Forms** (`https://api.web3forms.com/submit`).
+Needs a free access key from https://web3forms.com pasted into the `access_key` hidden
+input in [`index.html`](index.html). Without it the handler falls back to opening the
+visitor's email client, so the form still works. Any provider answering `{"success": true}`
+can replace it by changing only the `action` URL.
 
 ## Known follow-ups
 

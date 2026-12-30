@@ -337,11 +337,14 @@
     /* Contact Form
     ---------------------------------------------------------- */
     var ajaxContactForm = function () {
+        var PLACEHOLDER_KEY = "PASTE-YOUR-WEB3FORMS-KEY-HERE";
+
         $("#contactform").each(function () {
             $(this).validate({
                 submitHandler: function (form) {
                     var $form = $(form),
-                        str = $form.serialize(),
+                        fallbackEmail = $form.data("fallback-email"),
+                        accessKey = $form.find('[name="access_key"]').val(),
                         loading = $("<div />", { class: "loading" });
 
                     function showAlert(cls, result) {
@@ -354,16 +357,37 @@
                         );
                     }
 
+                    // No key configured yet: hand the message to the visitor's email client
+                    // so the form is never a dead end.
+                    if (!accessKey || accessKey === PLACEHOLDER_KEY) {
+                        var name = $form.find('[name="name"]').val() || "",
+                            email = $form.find('[name="email"]').val() || "",
+                            message = $form.find('[name="message"]').val() || "";
+
+                        var body =
+                            "Name: " + name + "\n" +
+                            "Email: " + email + "\n\n" +
+                            (message || "(no message)");
+
+                        window.location.href =
+                            "mailto:" + fallbackEmail +
+                            "?subject=" + encodeURIComponent("Portfolio enquiry from " + (name || "a visitor")) +
+                            "&body=" + encodeURIComponent(body);
+
+                        showAlert("msg-success", "Opening your email app so you can send the message.");
+                        return;
+                    }
+
                     $.ajax({
                         type: "POST",
                         url: $form.attr("action"),
-                        data: str,
+                        data: $form.serialize(),
                         dataType: "json",
                         beforeSend: function () {
                             $form.find(".send-wrap").append(loading);
                         },
                         success: function (res) {
-                            // FormSubmit returns {success:"true"}, Formspree/Web3Forms {ok|success:true}
+                            // Web3Forms / Formspree / getform all answer with a truthy success flag
                             var ok = res && (res.success === true || res.success === "true" || res.ok === true);
 
                             if (ok) {
@@ -375,14 +399,14 @@
                             } else {
                                 showAlert(
                                     "msg-error",
-                                    (res && res.message) || "Something went wrong. Please email me directly at ayushahir434@gmail.com."
+                                    (res && res.message) || "Something went wrong. Please email me directly at " + fallbackEmail + "."
                                 );
                             }
                         },
                         error: function () {
                             showAlert(
                                 "msg-error",
-                                "Could not send the message. Please email me directly at ayushahir434@gmail.com."
+                                "Could not send the message. Please email me directly at " + fallbackEmail + "."
                             );
                         },
                         complete: function () {

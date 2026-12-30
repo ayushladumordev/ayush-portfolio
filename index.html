@@ -39,7 +39,7 @@
     <link rel="stylesheet" href="assets/css/animate.css">
 
 
-    <link rel="stylesheet" type="text/css" href="assets/css/styles.css?v=apps-2">
+    <link rel="stylesheet" type="text/css" href="assets/css/styles.css?v=apps-3">
     <link rel="stylesheet" type="text/css" href="assets/css/lenis.css">
 
     <!-- Favicon and Touch Icons  -->
@@ -1222,17 +1222,21 @@
                                     enquiry, please drop me an email <br class="d-none d-lg-block">
                                     or fill the form - available now
                                 </h4>
-                                <!-- FormSubmit: no signup needed. The FIRST submission sends a one-time
-                                     activation link to ayushahir434@gmail.com - click it once and the form is live.
-                                     To swap providers just change the action URL (Formspree / Web3Forms both
-                                     work with the same JSON-AJAX handler in main.js). -->
+                                <!-- Web3Forms. TO ACTIVATE: get a free access key at https://web3forms.com
+                                     (enter your email, the key is mailed to you instantly) and paste it into
+                                     the access_key value below, replacing PASTE-YOUR-WEB3FORMS-KEY-HERE.
+                                     Until then the form falls back to opening the visitor's email client,
+                                     so it still works - see ajaxContactForm() in assets/js/main.js.
+                                     Any provider returning {"success": true} can be dropped in by changing
+                                     the action URL; the handler also understands Formspree and getform. -->
                                 <form class="form-contact" id="contactform" method="post"
-                                    action="https://formsubmit.co/ajax/ayushahir434@gmail.com"
+                                    action="https://api.web3forms.com/submit"
+                                    data-fallback-email="ayushahir434@gmail.com"
                                     novalidate="novalidate">
-                                    <input type="hidden" name="_subject" value="New enquiry from your portfolio">
-                                    <input type="hidden" name="_captcha" value="false">
-                                    <input type="hidden" name="_template" value="table">
-                                    <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true"
+                                    <input type="hidden" name="access_key" value="PASTE-YOUR-WEB3FORMS-KEY-HERE">
+                                    <input type="hidden" name="subject" value="New enquiry from your portfolio">
+                                    <input type="hidden" name="from_name" value="Portfolio contact form">
+                                    <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true"
                                         style="position:absolute;left:-9999px;opacity:0;height:0;width:0">
                                     <div class="form-content effectFade fadeUp no-div">
                                         <fieldset class="field-ip">
@@ -1518,7 +1522,7 @@
 
     <script src="assets/js/countto.js"></script>
     <script src="assets/js/animation-change-text.js"></script>
-    <script src="assets/js/main.js?v=cleanup-1"></script>
+    <script src="assets/js/main.js?v=form-2"></script>
 </body>
 
 </html>
